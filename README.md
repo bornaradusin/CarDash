@@ -11,6 +11,11 @@ A dashboard and home screen for Android car radios (built for a 1280×720 UIS786
 - **Apps**: everything installed on the radio.
 
 More in the [wiki](../../wiki).
+<p align="right">
+  <a href="https://www.buymeacoffee.com/bornaradusin">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="140">
+  </a>
+</p>
 
 ## Setting up
 
